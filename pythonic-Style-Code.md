@@ -32,6 +32,10 @@ b_set = [312,41,532,654,82]
 result = [(x, y) for x in a_set for y in b_set if x + y > 100]
 print(result)
 
+推导式
+odd = [i for i in range(1, 100) if i % 2 == 1]
+print(odd)
+
 
 list 的 正确姿势 
 from collections import deque

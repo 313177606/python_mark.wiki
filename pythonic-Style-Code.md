@@ -43,7 +43,7 @@ names.append('f')
 print(names)
 
 字符串格式化
-print('{name} from {country}'.format(name='lrh', country='china'))
+print('{name} from {country}'.format(name='linhoo', country='china'))
 
 
 

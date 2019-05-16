@@ -1,6 +1,7 @@
 # deque队列安全性
+##  测试 多进程 process 队列安全 
 
-``
+``````
 import collections
 from collections import deque
 import queue
@@ -33,5 +34,4 @@ if __name__ == '__main__':
 
     p1.join()
     p2.join()
-
-``
+``````

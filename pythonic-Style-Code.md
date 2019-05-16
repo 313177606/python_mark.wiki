@@ -46,6 +46,16 @@ print(names)
 print('{name} from {country}'.format(name='linhoo', country='china'))
 
 
+字典遍历正确姿势-生成器
+student = {
+    'name': 'Tom',
+    'age': 18
+}
+
+for k, v in student.items():
+    print(k, '-->', v)
+
+
 
 一行代码启动一个web服务 
 python -m SimpleHTTPServer    8080 

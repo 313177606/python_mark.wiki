@@ -42,6 +42,9 @@ names.appendleft('b')
 names.append('f')
 print(names)
 
+字符串格式化
+print('{name} from {country}'.format(name='lrh', country='china'))
+
 
 
 一行代码启动一个web服务 
